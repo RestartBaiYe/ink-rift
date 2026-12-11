@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.qa/
+.cinema/
+.cinema-master/
+.dsh/
+_legacy_backup/
+_parallel_skeleton_backup_*/
+*.log

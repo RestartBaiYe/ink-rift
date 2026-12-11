@@ -1,0 +1,28 @@
+{
+  "name": "ink-rift",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "description": "Ink Rift (墨隙：活字改命) — Daily Hanzi Alchemy Puzzle & Dual-World Noir Mystery (Pure Static Web App)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "npm run test:engine && npm run test:daily",
+    "test:engine": "esbuild src/core/gameEngine.test.ts --bundle --platform=node --format=esm --outfile=.qa/engine.test.mjs && node --test .qa/engine.test.mjs",
+    "test:daily": "esbuild src/core/dailyEngine.test.ts --bundle --platform=node --format=esm --outfile=.qa/daily.test.mjs && node --test .qa/daily.test.mjs"
+  },
+  "dependencies": {
+    "lxgw-wenkai-webfont": "^1.7.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "puppeteer-core": "^25.19.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
